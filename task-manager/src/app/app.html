@@ -1,0 +1,22 @@
+<div class="container">
+
+<h2>Task Manager</h2>
+
+<div class="add-task">
+<input [(ngModel)]= "newTask" placeholder="Enter Task">
+
+
+<button (click) = "addTask()">Add</button>
+</div>
+<app-task-list [tasks] = "tasks" 
+(taskCompleted)="onTaskCompleted($event)"
+(taskDeleted) = "onTaskDeleted($event)"
+></app-task-list>
+
+</div>
+
+
+<!-- Pass data to child -->
+<!-- [tasks] = "tasks"> -->
+ <!-- left side - child property
+ right side - parent property -->

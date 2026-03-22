@@ -1,0 +1,15 @@
+<div *ngFor = "let task of tasks" class="task">
+    <!-- For EACH task → create a div with class task -->
+    <span [style.text-decoration] = "task.completed ? 'line-through' :'none'" >
+    {{task.name}}
+    </span>
+
+    <button class= "complete-btn" (click) = "markCompleted(task.id)" *ngIf=" !task.completed">
+        Complete
+    </button>
+
+    <button class="delete-btn" (click) = "deleteTask(task.id)">
+        Delete
+    </button>
+
+</div>
